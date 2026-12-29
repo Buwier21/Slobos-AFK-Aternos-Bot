@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "Slobot00",
+    "username": "mikolaj",
     "password": "",
     "type": "offline"
   },
-  "server": {
+  "server":igorastopy.aternos.me {
     "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "port": 19692,
     "version": "",
     "try-creative": false
   },
